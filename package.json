@@ -1,0 +1,16 @@
+{
+    "name": "mp4shout",
+    "version": "0.1.0",
+    "description": "Adjust the overall volume of a video file with live preview and loudness sampling.",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron ."
+    },
+    "dependencies": {
+        "ffmpeg-static": "^5.2.0",
+        "ffprobe-static": "^3.1.0"
+    },
+    "devDependencies": {
+        "electron": "^31.0.0"
+    }
+}

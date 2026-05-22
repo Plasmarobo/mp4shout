@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>mp4shout</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>mp4shout</h1>
+        <div class="file-row">
+            <button id="openBtn">Open video…</button>
+            <span id="filePath" class="muted">No file loaded</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="player">
+            <video id="video" controls></video>
+        </section>
+
+        <section class="controls">
+            <div class="slider-row">
+                <label for="gain">Volume change</label>
+                <input type="range" id="gain" min="-30" max="30" step="0.1" value="0" />
+                <span id="gainValue">0.0 dB</span>
+                <button id="resetBtn" title="Reset slider">Reset</button>
+            </div>
+
+            <div class="preview-row">
+                <button id="previewQuietest" disabled>▶ Quietest 3s</button>
+                <button id="previewAverage" disabled>▶ Average 3s</button>
+                <button id="previewLoudest" disabled>▶ Loudest 3s</button>
+                <span id="analyzeStatus" class="muted"></span>
+            </div>
+
+            <div class="export-row">
+                <button id="saveAsBtn" disabled>Save as…</button>
+                <button id="overwriteBtn" disabled>Overwrite original</button>
+                <progress id="exportProgress" max="1" value="0" style="display:none"></progress>
+                <span id="exportStatus" class="muted"></span>
+            </div>
+        </section>
+    </main>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
